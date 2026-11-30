@@ -11,7 +11,7 @@
 	<key>pfm_format_version</key>
 	<integer>1</integer>
 	<key>pfm_last_modified</key>
-	<date>2026-11-30T13:48:48Z</date>
+	<date>2026-11-30T14:31:51Z</date>
 	<key>pfm_macos_min</key>
 	<string>10.8</string>
 	<key>pfm_note</key>
@@ -92,6 +92,8 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			<string>The human-readable name for the profile payload. The name appears on the Detail screen and doesn't need to be unique.</string>
 			<key>pfm_name</key>
 			<string>PayloadDisplayName</string>
+			<key>pfm_require</key>
+			<string>always</string>
 			<key>pfm_type</key>
 			<string>string</string>
 		</dict>
