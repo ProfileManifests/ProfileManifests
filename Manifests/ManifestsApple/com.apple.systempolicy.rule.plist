@@ -10,6 +10,9 @@
 	<string>com.apple.systempolicy.rule</string>
 	<key>pfm_format_version</key>
 	<integer>1</integer>
+	<key>pfm_imazing_note</key>
+	<string>This payload allows control over Gatekeeper's system policy rules. The keys and functionality are tightly related to the 'spctl' command line tool. For more information, see the manual page for 'spctl'.
+This payload can only exist in a device profile. If the payload is present in a user profile, an error occurs during installation and the profile installation fails.</string>
 	<key>pfm_last_modified</key>
 	<date>2026-11-30T13:48:48Z</date>
 	<key>pfm_macos_min</key>
@@ -172,5 +175,34 @@ During a profile replacement, the system updates payloads with the same 'Payload
 	<false/>
 	<key>pfm_version</key>
 	<integer>1</integer>
+	<key>pfmx_supported_oses</key>
+	<dict>
+		<key>macOS</key>
+		<dict>
+			<key>pfmx_allow_manual_install</key>
+			<true/>
+			<key>pfmx_delivery_methods</key>
+			<array>
+				<string>mobileconfig</string>
+			</array>
+			<key>pfmx_device_channel</key>
+			<true/>
+			<key>pfmx_introduced</key>
+			<string>10.8</string>
+			<key>pfmx_multiple</key>
+			<true/>
+			<key>pfmx_requires_dep</key>
+			<false/>
+			<key>pfmx_user_approved_mdm</key>
+			<false/>
+			<key>pfmx_user_channel</key>
+			<false/>
+			<key>pfmx_user_enrollment</key>
+			<dict>
+				<key>pfmx_mode</key>
+				<string>forbidden</string>
+			</dict>
+		</dict>
+	</dict>
 </dict>
 </plist>
