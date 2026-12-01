@@ -2488,6 +2488,15 @@
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
+		<key>com.apple.systempolicy.rule</key>
+		<dict>
+			<key>modified</key>
+			<date>2026-12-01T11:04:02Z</date>
+			<key>path</key>
+			<string>Manifests/ManifestsApple/com.apple.systempolicy.rule.plist</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
 		<key>com.apple.systempreferences</key>
 		<dict>
 			<key>modified</key>
@@ -2598,6 +2607,6 @@
 		</dict>
 	</dict>
 	<key>date</key>
-	<date>2026-11-13T09:25:36Z</date>
+	<date>2026-12-01T21:48:37Z</date>
 </dict>
 </plist>
