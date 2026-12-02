@@ -9,7 +9,7 @@
 	<key>pfm_format_version</key>
 	<integer>1</integer>
 	<key>pfm_last_modified</key>
-	<date>2026-12-02T08:58:35Z</date>
+	<date>2026-12-02T14:50:58Z</date>
 	<key>pfm_platforms</key>
 	<array>
 		<string>macOS</string>
@@ -189,7 +189,7 @@ A profile can consist of payloads with different version numbers. For example, c
 			<key>pfm_default</key>
 			<true/>
 			<key>pfm_description</key>
-			<string>If 'false', disables the dimming of all code editors apart for the focused one when working with multiple editors in the same window.</string>
+			<string>If 'false', disables the dimming of code editors other than the one focused, when working with multiple editors in the same window.</string>
 			<key>pfm_name</key>
 			<string>DVTWorkspaceDimUnfocusedEditorPanes</string>
 			<key>pfm_title</key>
