@@ -2333,7 +2333,7 @@
 			<key>path</key>
 			<string>Manifests/ManifestsApple/com.apple.security.firewall.plist</string>
 			<key>version</key>
-			<integer>4</integer>
+			<integer>5</integer>
 		</dict>
 		<key>com.apple.security.pem</key>
 		<dict>
@@ -2625,6 +2625,6 @@
 		</dict>
 	</dict>
 	<key>date</key>
-	<date>2026-12-02T17:08:11Z</date>
+	<date>2026-12-02T18:11:34Z</date>
 </dict>
 </plist>

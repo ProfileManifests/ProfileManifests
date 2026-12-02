@@ -142,6 +142,22 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			<false/>
 			<key>pfm_description</key>
 			<string>If 'true', the system enables blocking all incoming connections.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_name</key>
 			<string>BlockAllIncoming</string>
 			<key>pfm_title</key>
@@ -154,6 +170,22 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			<false/>
 			<key>pfm_description</key>
 			<string>If 'true', the system enables stealth mode.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_name</key>
 			<string>EnableStealthMode</string>
 			<key>pfm_title</key>
@@ -168,6 +200,35 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			</array>
 			<key>pfm_description</key>
 			<string>The list of apps with connections that the firewall controls.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>BlockAllIncoming</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_name</key>
 			<string>Applications</string>
 			<key>pfm_subkeys</key>
@@ -234,6 +295,22 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			<false/>
 			<key>pfm_description</key>
 			<string>If 'true', the system enables logging. Available in macOS 12 through macOS 14.6.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_macos_deprecated</key>
 			<string>15.0</string>
 			<key>pfm_macos_max</key>
@@ -262,6 +339,35 @@ During a profile replacement, the system updates payloads with the same 'Payload
 		<dict>
 			<key>pfm_description</key>
 			<string>The type of logging. Available in macOS 12 and through macOS 14.6.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableLogging</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_macos_deprecated</key>
 			<string>15.0</string>
 			<key>pfm_macos_max</key>
@@ -305,6 +411,35 @@ During a profile replacement, the system updates payloads with the same 'Payload
 			<key>pfm_description</key>
 			<string>If 'true', the system allows built-in software to receive incoming connections.
 Note: The system ensures that 'AllowSigned' always has a value. If missing from the payload, the system sets it to 'true'.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>BlockAllIncoming</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_macos_min</key>
 			<string>12.3</string>
 			<key>pfm_name</key>
@@ -328,6 +463,35 @@ Note: The system ensures that 'AllowSigned' always has a value. If missing from 
 			<key>pfm_description</key>
 			<string>If 'true', the system allows downloaded signed software to receive incoming connections.
 Note: The system ensures that 'AllowSignedApp' always has a value. If missing from the payload, the system sets it to 'true'.</string>
+			<key>pfm_exclude</key>
+			<array>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_n_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>EnableFirewall</string>
+						</dict>
+					</array>
+				</dict>
+				<dict>
+					<key>pfm_target_conditions</key>
+					<array>
+						<dict>
+							<key>pfm_range_list</key>
+							<array>
+								<true/>
+							</array>
+							<key>pfm_target</key>
+							<string>BlockAllIncoming</string>
+						</dict>
+					</array>
+				</dict>
+			</array>
 			<key>pfm_macos_min</key>
 			<string>12.3</string>
 			<key>pfm_name</key>
@@ -357,7 +521,7 @@ Note: The system ensures that 'AllowSignedApp' always has a value. If missing fr
 	<key>pfm_user_approved</key>
 	<false/>
 	<key>pfm_version</key>
-	<integer>4</integer>
+	<integer>5</integer>
 	<key>pfmx_supported_oses</key>
 	<dict>
 		<key>macOS</key>
