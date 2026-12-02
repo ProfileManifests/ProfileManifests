@@ -106,11 +106,11 @@
 		<key>com.apple.dt.Xcode</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-10-28T12:52:30Z</date>
+			<date>2026-12-02T14:50:58Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApple/com.apple.dt.Xcode.plist</string>
 			<key>version</key>
-			<integer>3</integer>
+			<integer>4</integer>
 		</dict>
 		<key>com.apple.finder</key>
 		<dict>
@@ -2625,6 +2625,6 @@
 		</dict>
 	</dict>
 	<key>date</key>
-	<date>2026-12-01T22:09:38Z</date>
+	<date>2026-12-02T17:08:11Z</date>
 </dict>
 </plist>
