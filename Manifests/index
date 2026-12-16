@@ -1126,7 +1126,7 @@
 		<key>com.twocanoes.xcreds</key>
 		<dict>
 			<key>modified</key>
-			<date>2026-06-23T15:59:45Z</date>
+			<date>2026-12-16T15:20:00Z</date>
 			<key>path</key>
 			<string>Manifests/ManagedPreferencesApplications/com.twocanoes.xcreds.plist</string>
 			<key>version</key>
@@ -2625,6 +2625,6 @@
 		</dict>
 	</dict>
 	<key>date</key>
-	<date>2026-12-16T10:07:17Z</date>
+	<date>2026-12-16T16:06:28Z</date>
 </dict>
 </plist>
