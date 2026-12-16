@@ -5,7 +5,7 @@
 	<key>pfm_app_url</key>
 	<string>https://github.com/twocanoes/xcreds</string>
 	<key>pfm_description</key>
-	<string>XCreds 5.9 (9148) OAuth Settings</string>
+	<string>XCreds 5.11 (9300) OAuth Settings</string>
 	<key>pfm_documentation_url</key>
 	<string>https://twocanoes.com/knowledge-base/xcreds-admin-guide/#preferences</string>
 	<key>pfm_domain</key>
@@ -401,6 +401,22 @@ A profile can consist of payloads with different version numbers. For example, c
 			<string>discoveryURL</string>
 			<key>pfm_title</key>
 			<string>Discovery URL</string>
+			<key>pfm_type</key>
+			<string>string</string>
+		</dict>
+		<dict>
+			<key>pfm_app_min</key>
+			<string>5.10</string>
+			<key>pfm_default</key>
+			<string>https://login.microsoftonline.com/common/.well-known/openid-configuration</string>
+			<key>pfm_description</key>
+			<string>If this URL is set, the endpoint will be called with a GET request with the access token as the bearer token to get id token information.</string>
+			<key>pfm_documentation_url</key>
+			<string>https://twocanoes.com/knowledge-base/xcreds-admin-guide/#preferences</string>
+			<key>pfm_name</key>
+			<string>altUserEndpointURL</string>
+			<key>pfm_title</key>
+			<string>Alternative User Endpoint URL</string>
 			<key>pfm_type</key>
 			<string>string</string>
 		</dict>
@@ -2213,6 +2229,6 @@ changing "passwordID" to the correct element ID. If the value you typed into the
 	<key>pfm_unique</key>
 	<false/>
 	<key>pfm_version</key>
-	<integer>16</integer>
+	<integer>18</integer>
 </dict>
 </plist>
