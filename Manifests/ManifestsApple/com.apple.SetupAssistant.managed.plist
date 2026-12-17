@@ -15,7 +15,7 @@
 	<key>pfm_ios_min</key>
 	<string>14.0</string>
 	<key>pfm_last_modified</key>
-	<date>2026-12-04T09:33:17Z</date>
+	<date>2026-12-17T16:05:15Z</date>
 	<key>pfm_macos_min</key>
 	<string>10.12</string>
 	<key>pfm_platforms</key>
@@ -186,7 +186,6 @@ During a profile replacement, the system updates payloads with the same 'Payload
 						<string>TermsOfAddress</string>
 						<string>TOS</string>
 						<string>Tips</string>
-						<string>UnlockWithWatch</string>
 						<string>UpdateCompleted</string>
 						<string>Wallpaper</string>
 						<string>WatchMigration</string>
@@ -236,7 +235,6 @@ During a profile replacement, the system updates payloads with the same 'Payload
 						<string>Terms of Address</string>
 						<string>Terms of Service</string>
 						<string>Tips</string>
-						<string>Unlock with Apple Watch</string>
 						<string>Update Completed</string>
 						<string>Wallpaper</string>
 						<string>Watch Migration</string>
