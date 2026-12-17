@@ -15,7 +15,7 @@
 	<key>pfm_ios_min</key>
 	<string>14.0</string>
 	<key>pfm_last_modified</key>
-	<date>2026-09-17T18:53:46Z</date>
+	<date>2026-12-17T16:05:15Z</date>
 	<key>pfm_macos_min</key>
 	<string>10.12</string>
 	<key>pfm_platforms</key>
@@ -179,12 +179,13 @@ During a profile replacement, the system updates payloads with the same 'Payload
 						<string>ScreenTime</string>
 						<string>SIMSetup</string>
 						<string>Siri</string>
+						<string>RemoteTutorial</string>
+						<string>SiriMic</string>
 						<string>SpokenLanguage</string>
 						<string>SoftwareUpdate</string>
 						<string>TermsOfAddress</string>
 						<string>TOS</string>
 						<string>Tips</string>
-						<string>UnlockWithWatch</string>
 						<string>UpdateCompleted</string>
 						<string>Wallpaper</string>
 						<string>WatchMigration</string>
@@ -227,12 +228,13 @@ During a profile replacement, the system updates payloads with the same 'Payload
 						<string>ScreenTime</string>
 						<string>SIM Setup</string>
 						<string>Siri</string>
+						<string>Siri Remote Tutorial</string>
+						<string>Speak Directly to Siri</string>
 						<string>Spoken Language</string>
 						<string>Software Update</string>
 						<string>Terms of Address</string>
 						<string>Terms of Service</string>
 						<string>Tips</string>
-						<string>Unlock with Apple Watch</string>
 						<string>Update Completed</string>
 						<string>Wallpaper</string>
 						<string>Watch Migration</string>
